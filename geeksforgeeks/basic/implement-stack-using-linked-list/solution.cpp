@@ -1,40 +1,31 @@
-/* Structure of linked list Node
-class Node {
-  public:
-    int data;
-    Node* next;
-
-    Node(int val) {
-        data = val;
-        next = nullptr;
-    }
-};*/
-
-class myStack {
+// struct StackNode {
+//     int data;
+//     StackNode* next;
+//     StackNode(int a) : data(a), next(NULL) {}
+// };
+class MyStack {
+  private:
+    StackNode *top;
 
   public:
-    myStack() {
-        // Initialize your data members
-    }
-
-    bool isEmpty() {
-        // check if the stack is empty
-    }
-
     void push(int x) {
-        // Adds an element x at the top of the stack
+        // code here
+        StackNode* newNode=new StackNode(x);
+        newNode->next=top;
+        top=newNode;
     }
 
-    void pop() {
-        // Removes the top element of the stack
+    int pop() {
+        // code here
+        if(!top){
+            return -1; //underflow
+        }
+        int value=top->data;
+        StackNode* temp=top;
+        top=top->next;
+        delete temp;
+        return value;
     }
 
-    int peek() {
-        // Returns the top element of the stack
-        // If stack is empty, return -1
-    }
-
-    int size() {
-        // Returns the current size of the stack
-    }
+    MyStack() { top = NULL; }
 };
