@@ -1,18 +1,9 @@
-#include <iostream>
-using namespace std;
+//User function Template for C++
 
-int main() {
-    int a;
-    int b;
-    int c;
-    cin >> a >> b >> c;
-
-    // Prints a
-    cout << a << endl;
-
-    // Prints b
-    cout << b << endl;
-
-    // Prints c
-    cout << c << endl;
+//Comment the part that outputs b
+void comment(int a,int b,int c)
+{
+    cout<<a<<endl;
+    // cout<<b<<endl;
+    cout<<c<<endl;
 }
