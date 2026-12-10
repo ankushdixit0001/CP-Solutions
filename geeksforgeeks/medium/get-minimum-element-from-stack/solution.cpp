@@ -1,26 +1,35 @@
-class SpecialStack {
+
+class Solution {
   public:
-    SpecialStack() {
-        // Define Stack
+    int mini;
+    stack<int>st;
+    Solution() {
+        // Code here
     }
-
     void push(int x) {
-        // Add an element to the top of Stack
+        if(st.empty()) mini=x;
+        else if(x<=mini){
+            st.push(mini);
+            mini=x;
+        }
+        st.push(x);
     }
-
     void pop() {
-        // Remove the top element from the Stack
+        if(st.empty()) return;
+        int temp=st.top();
+        st.pop();
+        if(temp==mini && !st.empty() ){
+            mini=st.top();
+            st.pop();
+        }
     }
-
     int peek() {
-        // Returns top element of the Stack
+        if(st.empty()) return -1;
+        return st.top();
     }
-
-    bool isEmpty() {
-        // Check if stack is empty
-    }
-
     int getMin() {
-        // Finds minimum element of Stack
+        if(st.empty()) return -1;
+        return mini;
     }
 };
+
