@@ -6,7 +6,7 @@ Competitive programming solutions synced automatically by CodeSync Pro.
 <!-- codesync-pro:start -->
 # Competitive Programming Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-355-10b981?style=for-the-badge) ![Streak](https://img.shields.io/badge/Streak-1_days-f59e0b?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-368-10b981?style=for-the-badge) ![Streak](https://img.shields.io/badge/Streak-1_days-f59e0b?style=for-the-badge)
 
 > Synced automatically via **CodeSync Pro** across LeetCode, Codeforces, GeeksforGeeks, CodeChef, HackerRank, and CSES.
 
@@ -14,7 +14,7 @@ Competitive programming solutions synced automatically by CodeSync Pro.
 
 | Platform | Solved | Folder |
 | :--- | :---: | :--- |
-| LeetCode | **195** | `./leetcode` |
+| LeetCode | **208** | `./leetcode` |
 | Codeforces | **1** | `./codeforces` |
 | GeeksforGeeks | **150** | `./geeksforgeeks` |
 | CodeChef | **0** | `./codechef` |
@@ -25,14 +25,14 @@ Competitive programming solutions synced automatically by CodeSync Pro.
 
 | Easy | Medium | Hard |
 | :---: | :---: | :---: |
-| **102** | **236** | **17** |
+| **107** | **242** | **19** |
 
 ## Top Languages
 
 | Language | Solutions |
 | :--- | :---: |
-| C++ | **343** |
-| Java | **7** |
+| C++ | **355** |
+| Java | **8** |
 | C | **3** |
 | Python | **1** |
 | JavaScript | **1** |
