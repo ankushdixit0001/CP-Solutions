@@ -1,9 +1,10 @@
-#include <iostream>
-using namespace std;
+// User function Template for C++
 
-int main() {
-    // code here
-    
+// Function to print each word in new line
+void printNewLine() {
 
-    return 0;
+    // Your code here
+    cout<<"Geeks"<<endl;
+    cout<<"for"<<endl;
+    cout<<"Geeks"<<endl;
 }
