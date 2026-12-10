@@ -34,8 +34,8 @@ Competitive programming solutions synced automatically by CodeSync Pro.
 | C++ | **342** |
 | Java | **7** |
 | C | **3** |
-| JavaScript | **1** |
 | Python | **1** |
+| JavaScript | **1** |
 
 _Last updated: 2026-12-10_
 <!-- codesync-pro:end -->
