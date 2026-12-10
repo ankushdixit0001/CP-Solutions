@@ -1,7 +1,29 @@
 class Solution {
   public:
     string removeKdig(string &s, int k) {
-        // code here
-        
+        string st;
+
+        for (char c : s) {
+            // Remove bigger digits from the end if possible
+            while (!st.empty() && k > 0 && st.back() > c) {
+                st.pop_back();
+                k--;
+            }
+            st.push_back(c);
+        }
+
+        // If k is still left, remove from the end
+        while (k > 0 && !st.empty()) {
+            st.pop_back();
+            k--;
+        }
+
+        // Remove leading zeros
+        int i = 0;
+        while (i < st.size() && st[i] == '0') i++;
+
+        string ans = st.substr(i);
+
+        return ans.empty() ? "0" : ans;
     }
 };
