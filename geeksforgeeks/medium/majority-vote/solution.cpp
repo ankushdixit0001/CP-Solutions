@@ -1,0 +1,7 @@
+class Solution {
+  public:
+    vector<int> findMajority(vector<int>& arr) {
+        // code here
+        
+    }
+};
