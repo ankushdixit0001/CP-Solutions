@@ -1,0 +1,30 @@
+# Merge Without Extra Space
+
+![Platform](https://img.shields.io/badge/Platform-GeeksforGeeks-3b82f6?style=flat-square) ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-f59e0b?style=flat-square) ![Language](https://img.shields.io/badge/Language-C%2B%2B-8b5cf6?style=flat-square)
+
+- **Problem Link:** [https://www.geeksforgeeks.org/problems/merge-two-sorted-arrays-1587115620/1](https://www.geeksforgeeks.org/problems/merge-two-sorted-arrays-1587115620/1)
+- **Topics:** Medium
+
+## Problem Statement
+
+Given two sorted arrays **a[]** and **b[] **of size **n **and **m **respectively, the task is to merge them in sorted order without using any **extra space**. Modify **a[]** so that it contains the first **n** elements and modify **b[]** so that it contains the last **m** elements.
+
+**Examples:**
+
+```
+Input: a[] = [2, 4, 7, 10], b[] = [2, 3]
+Output: a[] = [2, 2, 3, 4], b[] = [7, 10]
+Explanation: After merging the two non-decreasing arrays, we get, [2, 2, 3, 4, 7, 10]
+```
+
+```
+Input: a[] = [1, 5, 9, 10, 15, 20], b[] = [2, 3, 8, 13]
+Output: a[] = [1, 2, 3, 5, 8, 9], b[] = [10, 13, 15, 20]
+Explanation: After merging two sorted arrays we get [1, 2, 3, 5, 8, 9, 10, 13, 15, 20].
+```
+
+```
+Input: a[] = [0, 1], b[] = [2, 3]
+Output: a[] = [0, 1], b[] = [2, 3]
+Explanation: After merging two sorted arrays we get [0, 1, 2, 3].
+```
