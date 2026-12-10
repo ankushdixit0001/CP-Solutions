@@ -1,16 +1,16 @@
-/* Linked List Node Structure
+/*
 class NodeLL {
   public:
-    int data;
+    int 
+    ;
+    data;
     NodeLL *next;
 
     NodeLL(int x) {
         data = x;
-        next = nullptr;
+        next = NULL;
     }
 };
-
-Binary Tree Node Structure
 class Node {
   public:
     int data;
@@ -19,8 +19,8 @@ class Node {
 
     Node(int x) {
         data = x;
-        left = nullptr;
-        right = nullptr;
+        left = NULL;
+        right = NULL;
     }
 };
 */
@@ -28,7 +28,32 @@ class Node {
 class Solution {
   public:
     Node *linkedListToBinaryTree(NodeLL *head) {
-        // code here
+        // base case
+        if(!head) return nullptr;
+        // root
+        Node* root=new Node(head->data);
+        queue<Node*> q;
+        q.push(root);
+        head=head->next;
         
+        while(head){
+            Node* parent=q.front();
+            q.pop();
+            // build left node
+            if(head){
+                Node* left=new Node(head->data);
+                parent->left=left;
+                q.push(left);
+                head=head->next;
+            }
+            // build right node
+            if(head){
+                Node* right=new Node(head->data);
+                parent->right=right;
+                q.push(right);
+                head=head->next;
+            }
+        }
+        return root;
     }
 };
