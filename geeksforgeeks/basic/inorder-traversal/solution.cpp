@@ -1,20 +1,36 @@
-/* Structure of Binary Tree Node
+/*
+// Tree Node
 class Node {
   public:
     int data;
     Node* left;
     Node* right;
 
+    // Constructor to initialize a new node
     Node(int val) {
         data = val;
-        left = right = nullptr;
+        left = NULL;
+        right = NULL;
     }
-};*/
+};
+*/
 
 class Solution {
+    // Function to return a list containing the inorder traversal of the tree.
+    private:
+    void inorder(Node* root, vector<int> &ans) {
+        if(root==NULL){
+            return;
+        }
+        inorder(root->left,ans);
+        ans.push_back(root->data);
+        inorder(root->right,ans);
+    }
   public:
     vector<int> inOrder(Node* root) {
-        // code here
-        
+        // Your code here
+        vector<int> ans;
+        inorder(root,ans);
+        return ans;
     }
 };
