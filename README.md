@@ -1,9 +1,37 @@
 # CP-Solutions
+Competitive programming solutions synced automatically by CodeSync Pro.
 
-> Auto-synced with **[CodeSync-Pro](https://github.com/ankushdixit0001)** • Total Solved: **3**
+---
 
-| # | Problem | Platform | Difficulty | Date Solved | Time |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | [1083 - Missing Number](./CSES/Medium/1083-Missing-Number) | [CSES](https://cses.fi/problemset/task/1083) | Medium | 16 Dec 2026 | 02:40 pm |
-| 2 | [11. Container With Most Water](./LeetCode/Medium/11.-Container-With-Most-Water) | [LeetCode](https://leetcode.com/problems/container-with-most-water/) | Medium | 20 Dec 2026 | 01:51 pm |
-| 3 | [Factorial](./GeeksforGeeks/Easy/Factorial) | [GeeksforGeeks](https://www.geeksforgeeks.org/problems/factorial5739/1?source=explore) | Easy | 20 Dec 2026 | 04:49 pm |
+<!-- codesync-pro:start -->
+# Competitive Programming Solutions
+
+![Total Solved](https://img.shields.io/badge/Total_Solved-4-10b981?style=for-the-badge) ![Streak](https://img.shields.io/badge/Streak-1_days-f59e0b?style=for-the-badge)
+
+> Synced automatically via **CodeSync Pro** across LeetCode, Codeforces, GeeksforGeeks, CodeChef, HackerRank, and CSES.
+
+## Platform Breakdown
+
+| Platform | Solved | Folder |
+| :--- | :---: | :--- |
+| LeetCode | **1** | `./leetcode` |
+| Codeforces | **0** | `./codeforces` |
+| GeeksforGeeks | **2** | `./geeksforgeeks` |
+| CodeChef | **0** | `./codechef` |
+| HackerRank | **0** | `./hackerrank` |
+| CSES | **1** | `./cses` |
+
+## Difficulty Summary
+
+| Easy | Medium | Hard |
+| :---: | :---: | :---: |
+| **2** | **2** | **0** |
+
+## Top Languages
+
+| Language | Solutions |
+| :--- | :---: |
+| C++ | **1** |
+
+_Last updated: 2026-12-20_
+<!-- codesync-pro:end -->
