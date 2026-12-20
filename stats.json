@@ -1,22 +1,24 @@
 {
-  "totalSolved": 1,
+  "totalSolved": 2,
   "currentStreak": 1,
   "maxStreak": 1,
-  "lastSyncDate": "2026-12-16",
+  "lastSyncDate": "2026-12-20",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 0,
-    "medium": 1,
+    "medium": 2,
     "hard": 0,
     "basic": 0
   },
   "syncedProblems": {
-    "CSES_1083_-_Missing_Number": true
+    "CSES_1083_-_Missing_Number": true,
+    "LeetCode_11._Container_With_Most_Water": true
   },
   "activityHistory": {
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "1083 - Missing Number"
+    "11. Container With Most Water"
   ]
 }
