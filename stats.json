@@ -1,12 +1,12 @@
 {
-  "totalSolved": 5,
+  "totalSolved": 6,
   "currentStreak": 1,
   "maxStreak": 1,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 3,
-    "medium": 2,
+    "medium": 3,
     "hard": 0,
     "basic": 0
   },
@@ -15,17 +15,19 @@
     "LeetCode_11._Container_With_Most_Water": true,
     "GeeksforGeeks_Factorial": true,
     "GeeksforGeeks_Convert_Celsius_To_Fahrenheit": true,
-    "LeetCode_125._Valid_Palindrome": true
+    "LeetCode_125._Valid_Palindrome": true,
+    "CSES_1069_-_Repetitions": true
   },
   "activityHistory": {
     "2026-12-16": 1,
     "2026-12-20": 3,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "todayProblems": [
-    "125. Valid Palindrome"
+    "125. Valid Palindrome",
+    "1069 - Repetitions"
   ],
   "byLanguage": {
-    "C++": 2
+    "C++": 3
   }
 }
