@@ -1,11 +1,11 @@
 {
-  "totalSolved": 4,
+  "totalSolved": 5,
   "currentStreak": 1,
   "maxStreak": 1,
-  "lastSyncDate": "2026-12-20",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-22",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 2,
+    "easy": 3,
     "medium": 2,
     "hard": 0,
     "basic": 0
@@ -14,18 +14,18 @@
     "CSES_1083_-_Missing_Number": true,
     "LeetCode_11._Container_With_Most_Water": true,
     "GeeksforGeeks_Factorial": true,
-    "GeeksforGeeks_Convert_Celsius_To_Fahrenheit": true
+    "GeeksforGeeks_Convert_Celsius_To_Fahrenheit": true,
+    "LeetCode_125._Valid_Palindrome": true
   },
   "activityHistory": {
     "2026-12-16": 1,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "11. Container With Most Water",
-    "Factorial",
-    "Convert Celsius To Fahrenheit"
+    "125. Valid Palindrome"
   ],
   "byLanguage": {
-    "C++": 1
+    "C++": 2
   }
 }
