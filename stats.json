@@ -1,12 +1,12 @@
 {
-  "totalSolved": 454,
+  "totalSolved": 456,
   "currentStreak": 1,
   "maxStreak": 1,
   "lastSyncDate": "2026-12-24",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 171,
-    "medium": 242,
+    "medium": 244,
     "hard": 39,
     "basic": 0,
     "unrated": 2
@@ -18,7 +18,9 @@
     "GeeksforGeeks_Convert_Celsius_To_Fahrenheit": true,
     "LeetCode_125._Valid_Palindrome": true,
     "CSES_1069_-_Repetitions": true,
-    "CodeChef_PREP58_-_Cycle_in_a_linked_list": true
+    "CodeChef_PREP58_-_Cycle_in_a_linked_list": true,
+    "HackerRank_Time_Conversion": true,
+    "HackerRank_A_Very_Big_Sum": true
   },
   "activityHistory": {
     "2026-12-16": 1,
@@ -30,7 +32,7 @@
     "PREP58 - Cycle in a linked list"
   ],
   "byLanguage": {
-    "C++": 440,
+    "C++": 442,
     "Python": 2,
     "C": 3,
     "Java": 8,
