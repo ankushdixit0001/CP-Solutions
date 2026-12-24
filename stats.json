@@ -1,11 +1,11 @@
 {
-  "totalSolved": 456,
+  "totalSolved": 457,
   "currentStreak": 1,
   "maxStreak": 1,
   "lastSyncDate": "2026-12-24",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 171,
+    "easy": 172,
     "medium": 244,
     "hard": 39,
     "basic": 0,
@@ -20,7 +20,8 @@
     "CSES_1069_-_Repetitions": true,
     "CodeChef_PREP58_-_Cycle_in_a_linked_list": true,
     "HackerRank_Time_Conversion": true,
-    "HackerRank_A_Very_Big_Sum": true
+    "HackerRank_A_Very_Big_Sum": true,
+    "LeetCode_144._Binary_Tree_Preorder_Traversal": true
   },
   "activityHistory": {
     "2026-12-16": 1,
@@ -32,7 +33,7 @@
     "PREP58 - Cycle in a linked list"
   ],
   "byLanguage": {
-    "C++": 442,
+    "C++": 443,
     "Python": 2,
     "C": 3,
     "Java": 8,
