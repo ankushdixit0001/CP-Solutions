@@ -1,12 +1,12 @@
 {
-  "totalSolved": 453,
+  "totalSolved": 454,
   "currentStreak": 1,
   "maxStreak": 1,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-24",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 171,
-    "medium": 241,
+    "medium": 242,
     "hard": 39,
     "basic": 0,
     "unrated": 2
@@ -17,22 +17,26 @@
     "GeeksforGeeks_Factorial": true,
     "GeeksforGeeks_Convert_Celsius_To_Fahrenheit": true,
     "LeetCode_125._Valid_Palindrome": true,
-    "CSES_1069_-_Repetitions": true
+    "CSES_1069_-_Repetitions": true,
+    "CodeChef_PREP58_-_Cycle_in_a_linked_list": true
   },
   "activityHistory": {
     "2026-12-16": 1,
     "2026-12-20": 3,
-    "2026-12-22": 2
+    "2026-12-22": 2,
+    "2026-12-24": 1
   },
   "todayProblems": [
-    "125. Valid Palindrome",
-    "1069 - Repetitions"
+    "PREP58 - Cycle in a linked list"
   ],
   "byLanguage": {
-    "C++": 439,
+    "C++": 440,
     "Python": 2,
     "C": 3,
     "Java": 8,
     "JavaScript": 1
+  },
+  "difficultyById": {
+    "codechef|prep58": "Medium"
   }
 }
