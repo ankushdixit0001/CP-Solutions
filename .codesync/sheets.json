@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "marks": {
+  "a2z|0.0": {
+   "done": true
+  },
+  "a2z|0.4": {
+   "done": true
+  },
+  "a2z|0.6": {
+   "done": true
+  },
+  "a2z|0.8": {
+   "done": false
+  },
+  "gfg|s:forloopprimecheckjava": {
+   "done": true
+  },
+  "gfg|s:javaifelsedecisionmaking0924": {
+   "done": true
+  },
+  "gfg|s:javaswitchcasestatement3529": {
+   "done": true
+  },
+  "gfg|s:secondlargest3735": {
+   "done": true
+  },
+  "leetcode|containsduplicate": {
+   "done": true
+  },
+  "leetcode|palindromenumber": {
+   "done": false
+  },
+  "leetcode|reverseinteger": {
+   "done": false
+  },
+  "url|https://bit.ly/3DqE0ac": {
+   "done": true
+  },
+  "url|https://bit.ly/3Dqmgvx": {
+   "done": true
+  }
+ }
+}
