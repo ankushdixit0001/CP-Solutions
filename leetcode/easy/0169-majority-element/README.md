@@ -1,0 +1,40 @@
+# 169. Majority Element
+
+![Platform](https://img.shields.io/badge/Platform-LeetCode-3b82f6?style=flat-square) ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-10b981?style=flat-square) ![Language](https://img.shields.io/badge/Language-C%2B%2B-8b5cf6?style=flat-square)
+
+- **Problem Link:** [https://leetcode.com/problems/majority-element/](https://leetcode.com/problems/majority-element/)
+- **Runtime:** 1 ms
+- **Memory:** 41.9 MB
+- **Topics:** Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
+
+## Problem Statement
+
+Given an array `nums` of size `n`, return *the majority element*.
+
+The majority element is the element that appears more than `&lfloor;n / 2&rfloor;` times. You may assume that the majority element always exists in the array.
+
+**Example 1:**
+
+```
+Input: nums = [3,2,3]
+Output: 3
+```
+
+**Example 2:**
+
+```
+Input: nums = [2,2,1,1,1,2,2]
+Output: 2
+```
+
+**Constraints:**
+
+- `n == nums.length`
+
+- `1 <= n <= 5 * 104`
+
+- `-109 <= nums[i] <= 109`
+
+- The input is generated such that a majority element will exist in the array.
+
+**Follow-up:** Could you solve the problem in linear time and in `O(1)` space?
